@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "sqlite3.h": "c",
+        "libpq-fe.h": "c",
+        "stdlib.h": "c"
+    }
+}
